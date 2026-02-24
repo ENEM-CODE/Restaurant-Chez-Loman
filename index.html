@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chez Loman Restaurant | Le goût authentique de Yopougon</title>
+  <meta name="description" content="Restaurant ivoirien à Yopougon Basile Boli. Sauces, grillades et spécialités locales. Commander sur place ou à distance.">
+
+  <!-- la favcon -->
+
+  <link rel="shortcut icon" href="images/logo-loman (2).png" type="image/x-icon">
+
+  <!-- les key words -->
+  <meta name="keywords" content="restaurant ivoirien, Yopougon, Basile Boli, garba, sauce aubergine, poulet braisé, gombo grillé, cuisine locale, commander en ligne, plats à emporter, Enem, Niamba Midid Emmanuel, Enem Center, Enem Coding">
+
+  <!-- les balises og -->
+  <meta property="og:title" content="Loman Restaurant — Titre de la page" />
+  <meta property="og:description" content="Description courte et accrocheuse du restaurant ou de la page." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://votre-domaine.exemple/page" />
+  <meta property="og:image" content="https://votre-domaine.exemple/images/og-image.jpg" />
+  <meta property="og:site_name" content="Loman Restaurant" />
+  <meta property="og:locale" content="fr_FR" />
+
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (icônes utensils, whatsapp, moon, etc.) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- lien css -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR UNIQUE  -->
+  <nav class="navbar navbar-expand-lg navbar-loman fixed-top" id="mainNav">
+    <div class="container">
+
+      <!-- Logo + Nom du restaurant -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <!-- image logo provided by user -->
+        <img src="images/logo-loman (2).png" alt="Logo Loman" class="logo-img" style="height:40px;">
+
+        <span class="brand-name">Chez <strong>Loman</strong></span>
+      </a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Liens de navigation -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">À Propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+          <!-- Bouton toggle thème clair/sombre -->
+          <li class="nav-item ms-2">
+            <button class="btn-theme" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">
+            </button>
+          </li>
+
+          <!-- Bouton Commander (lien vers menu.html) -->
+          <li class="nav-item">
+            <a class="btn btn-loman ms-2" href="menu.html">
+              Commander <i class="fa-brands fa-whatsapp ms-1"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+ <!-- SECTION HERO -->
+  <section class="hero-section py-5 mt-5">
+    <div class="container hero-content">
+      <div class="row align-items-center">
+
+        <!-- Texte héro -->
+        <div class="col-lg-7">
+          <p class="hero-slogan mb-3 animate-fade-in">Le goût authentique de Yopougon</p>
+          <h1 class="hero-title mb-4 animate-fade-in animate-delay-1">Chez Loman Restaurant</h1>
+          <p class="text-white fs-5 mb-4 opacity-90 animate-fade-in animate-delay-2">
+            Découvrez les saveurs authentiques de la gastronomie ivoirienne.
+            Convivialité, qualité et prix accessibles au cœur de Yopougon Basile Boli.
+          </p>
+          <div class="d-flex flex-wrap gap-3 animate-fade-in animate-delay-3">
+            <a href="menu.html" class="btn btn-loman">Voir le Menu</a>
+            <a href="https://wa.me/2250000000000?text=Bonjour,%20je%20souhaite%20commander"
+               class="btn btn-loman-outline" target="_blank" rel="noopener">
+              Commander Maintenant
+            </a>
+          </div>
+        </div>
+
+        <!-- Image héro -->
+        <div class="col-lg-5 d-none d-lg-block text-center animate-fade-in animate-delay-4">
+          <img src="images/garba_de_chez_loman.png" alt="Garba de Chez Loman"
+               class="img-fluid rounded-4 shadow-lg"
+               style="max-height: 400px; object-fit: cover;">
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+
+
+  <!-- section NOS SPÉCIALITÉS  -->
+  <section class="py-5" style="background: var(--bg-secondary);">
+    <div class="container py-5">
+      <h2 class="section-title text-center mb-5">Nos Spécialités</h2>
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-plat">
+            <img src="images/garba_de_chez_loman.png" alt="Garba">
+            <div class="card-body">
+              <h5 class="card-title">Garba de Chez Loman</h5>
+              <p class="card-text text-muted small">À partir de 1000 F CFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-plat">
+            <img src="images/sauce_aubergine.png" alt="Sauce aubergine">
+            <div class="card-body">
+              <h5 class="card-title">Sauce aubergine</h5>
+              <p class="card-text text-muted small">À partir de 1500 F CFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-plat">
+            <img src="images/poulet_braisé_poulet_sauté.png" alt="Poulet braisé">
+            <div class="card-body">
+              <h5 class="card-title">Poulet braisé</h5>
+              <p class="card-text text-muted small">À partir de 2000 F CFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-plat">
+            <img src="images/gombo_grillé+riz.png" alt="Gombo grillé">
+            <div class="card-body">
+              <h5 class="card-title">Gombo grillé + riz</h5>
+              <p class="card-text text-muted small">À partir de 1500 F CFA</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="menu.html" class="btn btn-loman">Voir tout le menu</a>
+      </div>
+    </div>
+  </section>
+ 
+
+
+  <!-- POURQUOI CHEZ LOMAN -->
+  <section class="py-5" style="background: var(--bg-primary);">
+    <div class="container py-5">
+      <h2 class="section-title text-center mb-5">Pourquoi choisir Chez Loman</h2>
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-item">
+            <div class="icon">🍲</div>
+            <h5>Saveurs locales authentiques</h5>
+            <p class="mb-0 small">Recettes traditionnelles ivoiriennes préparées avec soin.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-item">
+            <div class="icon">💰</div>
+            <h5>Prix accessibles</h5>
+            <p class="mb-0 small">Une cuisine de qualité à des tarifs qui restent abordables.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-item">
+            <div class="icon">⚡</div>
+            <h5>Service rapide</h5>
+            <p class="mb-0 small">Commandes traitées avec efficacité, sur place ou à emporter.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-item">
+            <div class="icon">❤️</div>
+            <h5>Ambiance chaleureuse</h5>
+            <p class="mb-0 small">Un cadre convivial pour partager un bon moment.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+<!-- avis client -->
+  <section class="py-5" style="background: var(--bg-secondary);">
+    <div class="container py-5">
+      <h2 class="section-title text-center mb-5">Avis clients</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="avis-card">
+            <p class="mb-3">"Le garba est exceptionnel ! On sent l'authenticité dans chaque plat."</p>
+            <strong>— Marie K., Yopougon</strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="avis-card">
+            <p class="mb-3">"Prix corrects, portions généreuses. Je recommande vivement."</p>
+            <strong>— Kouassi Pascal., Abidjan</strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="avis-card">
+            <p class="mb-3">"Service rapide et accueillant. Une adresse à connaître !"</p>
+            <strong>— Aïcha T., Cocody</strong>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+
+
+ <!-- localisation -->
+  <section class="py-5" style="background: var(--bg-primary);">
+    <div class="container py-5">
+      <h2 class="section-title text-center mb-5">Où nous trouver</h2>
+      <div class="row align-items-center">
+
+        <!-- Infos adresse -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <p class="mb-3"><strong>📍 Yopougon Basile Boli</strong></p>
+          <p class="mb-2">Derrière l'Église Baptiste, près de l'EPV Les Lucioles</p>
+          <p class="mb-3">Abidjan, Côte d'Ivoire</p>
+          <a href="contact.html" class="btn btn-loman">Voir la carte & Contact</a>
+        </div>
+
+        <!-- Carte Google Maps -->
+        <div class="col-lg-6">
+          <div class="ratio ratio-16x9 rounded-3 overflow-hidden border"
+               style="border-color: var(--border-color) !important;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3971.25!2d-4.09!3d5.317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1c09e49aed455%3A0x4740f8bb1f87bd97!2sYopougon%2C%20Abidjan!5e0!3m2!1sfr!2sci!4v1"
+              allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation Chez Loman - Yopougon">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+<!-- footer -->
+  <footer class="footer-loman">
+    <div class="container">
+      <div class="row py-4">
+
+        <!-- Slogan -->
+        <div class="col-md-4 mb-4 mb-md-0">
+          <p class="brand-name fs-5 fw-bold">Chez <strong>Loman</strong></p>
+          <p>Le goût authentique de Yopougon</p>
+        </div>
+
+        <!-- Navigation rapide -->
+        <div class="col-md-4 mb-4 mb-md-0">
+          <h6 class="mb-3">Navigation</h6>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact rapide -->
+        <div class="col-md-4">
+          <h6 class="mb-3">Contact rapide</h6>
+          <a href="https://wa.me/2250000000000" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp me-1"></i> WhatsApp
+          </a>
+        </div>
+
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center mb-0 small opacity-75">© 2026 Chez Loman Restaurant. Tous droits réservés.</p>
+    </div>
+  </footer>
+  
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script principal (thème, panier) -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

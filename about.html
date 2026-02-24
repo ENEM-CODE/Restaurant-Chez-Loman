@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos | Chez Loman Restaurant</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Styles personnalisés -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-loman fixed-top" id="mainNav">
+    <div class="container">
+      <!-- Logo + Nom du restaurant -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo-loman (2).png" alt="Logo Loman" class="logo-img" style="height:40px;">
+        <span class="brand-name">Chez <strong>Loman</strong></span>
+      </a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Liens de navigation -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">À Propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <!-- Bouton toggle thème clair/sombre -->
+          <li class="nav-item ms-2">
+            <button class="btn-theme" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">
+              🌙
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-5 mt-5 pb-5">
+    <div class="container py-5">
+      <h1 class="section-title mb-5">À propos de Chez Loman</h1>
+
+      <!-- Histoire -->
+      <section class="mb-5">
+        <h2 class="h4 mb-4" style="color: var(--vert-principal);">Notre histoire</h2>
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <p class="mb-3">
+              <strong>Chez Loman</strong> est né de la passion pour la gastronomie ivoirienne et du désir de partager 
+              les saveurs authentiques de Yopougon avec tous. Installé à Basile Boli, derrière l'Église Baptiste, 
+              notre restaurant s'inscrit dans le quotidien du quartier depuis ses débuts.
+            </p>
+            <p class="mb-0">
+              Nous croyons que chaque plat raconte une histoire. Nos sauces, nos grillades et nos spécialités 
+              sont préparées selon des recettes traditionnelles, transmises et perfectionnées au fil du temps, 
+              pour offrir une expérience culinaire fidèle à l'authenticité ivoirienne.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <img src="images/garba_de_chez_loman.png" alt="Spécialité Garba" class="img-fluid rounded-3 shadow">
+          </div>
+        </div>
+      </section>
+
+      <!-- Vision -->
+      <section class="mb-5 py-4" style="background: var(--card-bg); border-radius: 16px; padding: 2rem !important; border: 1px solid var(--border-color);">
+        <h2 class="h4 mb-4" style="color: var(--vert-principal);">Notre vision</h2>
+        <p class="mb-0">
+          Devenir la référence de la cuisine ivoirienne à Yopougon : un lieu où convivialité, qualité et 
+          accessibilité se rencontrent. Nous visons à faire découvrir et redécouvrir les saveurs locales 
+          à nos clients, qu'ils viennent sur place ou commandent à distance.
+        </p>
+      </section>
+
+      <!-- Engagement qualité -->
+      <section class="mb-5">
+        <h2 class="h4 mb-4" style="color: var(--vert-principal);">Notre engagement qualité</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="why-item">
+              <div class="icon">🥬</div>
+              <h6>Ingrédients frais</h6>
+              <p class="small mb-0">Produits sélectionnés pour garantir fraîcheur et goût.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="why-item">
+              <div class="icon">👨‍🍳</div>
+              <h6>Préparation soignée</h6>
+              <p class="small mb-0">Chaque plat est préparé avec attention et respect des recettes.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="why-item">
+              <div class="icon">⏱️</div>
+              <h6>Service rapide</h6>
+              <p class="small mb-0">Commandes traitées dans les meilleurs délais.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="why-item">
+              <div class="icon">😊</div>
+              <h6>Accueil chaleureux</h6>
+              <p class="small mb-0">Une équipe à l'écoute pour vous offrir un moment agréable.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photos du lieu -->
+      <section class="mb-5">
+        <h2 class="h4 mb-4" style="color: var(--vert-principal);">Notre univers</h2>
+        <div class="row g-3">
+          <div class="col-6 col-lg-3">
+            <img src="images/sauce_aubergine.png" alt="Sauce aubergine" class="img-fluid rounded-3 w-100" style="height: 180px; object-fit: cover;">
+          </div>
+          <div class="col-6 col-lg-3">
+            <img src="images/poulet_braisé_poulet_sauté.png" alt="Poulet braisé" class="img-fluid rounded-3 w-100" style="height: 180px; object-fit: cover;">
+          </div>
+          <div class="col-6 col-lg-3">
+            <img src="images/gombo_grillé+riz.png" alt="Gombo grillé" class="img-fluid rounded-3 w-100" style="height: 180px; object-fit: cover;">
+          </div>
+          <div class="col-6 col-lg-3">
+            <img src="images/poisson_braisé.png" alt="Poisson braisé" class="img-fluid rounded-3 w-100" style="height: 180px; object-fit: cover;">
+          </div>
+        </div>
+      </section>
+
+      <!-- Message du fondateur -->
+      <section class="py-4 px-4 rounded-3" style="background: linear-gradient(135deg, var(--vert-principal), var(--vert-secondaire)); color: #fff;">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h3 class="h5 mb-3">Message du fondateur</h3>
+            <p class="mb-0 opacity-90">
+              "Chez Loman, c'est plus qu'un restaurant : c'est un lieu de partage. Notre ambition est simple : 
+              faire vivre la gastronomie ivoirienne au quotidien, avec authenticité et générosité. 
+              Merci de nous faire confiance."
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+            <a href="contact.html" class="btn btn-loman">Nous contacter</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer-loman">
+    <div class="container py-4">
+      <p class="text-center mb-0">© 2026 Chez Loman Restaurant</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

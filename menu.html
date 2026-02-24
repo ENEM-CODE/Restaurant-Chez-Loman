@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Chez Loman Restaurant</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Styles personnalisés -->
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-loman fixed-top" id="mainNav">
+    <div class="container">
+      <!-- Logo + Nom du restaurant -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo-loman (2).png" alt="Logo Loman" class="logo-img" style="height:40px;">
+        <span class="brand-name">Chez <strong>Loman</strong></span>
+      </a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Liens de navigation -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">À Propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <!-- Bouton toggle thème clair/sombre -->
+          <li class="nav-item ms-2">
+            <button class="btn-theme" id="themeToggle" title="Changer le thème" aria-label="Changer le thème">
+              🌙
+            </button>
+          </li>
+          <!-- Bouton Commander -->
+          <li class="nav-item">
+            <button class="btn btn-loman ms-2 position-relative" id="cartBtn">
+              🛒 Panier <span class="badge bg-light text-dark ms-1" id="cartCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-5 mt-5 pb-5">
+    <div class="container py-5">
+      <h1 class="section-title mb-4">Menu & Commande</h1>
+      <p class="mb-5" style="color: var(--text-secondary);">Choisissez vos plats et commandez facilement par WhatsApp.</p>
+
+      <!-- Filtres par catégorie -->
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <button class="btn filter-btn active" data-cat="all" style="border-color: var(--vert-principal); color: var(--vert-principal);">Tout</button>
+        <button class="btn btn-outline-secondary filter-btn" data-cat="sauces">Sauces</button>
+        <button class="btn btn-outline-secondary filter-btn" data-cat="grillades">Grillades</button>
+        <button class="btn btn-outline-secondary filter-btn" data-cat="specialites">Spécialités</button>
+        <button class="btn btn-outline-secondary filter-btn" data-cat="boissons">Boissons</button>
+      </div>
+
+      <!-- Grille des plats -->
+      <div class="row g-4" id="menuGrid"></div>
+    </div>
+  </main>
+
+  <!-- Panier latéral -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="p-4 border-bottom" style="border-color: var(--border-color) !important;">
+      <div class="d-flex justify-content-between align-items-center">
+        <h4 class="mb-0">Votre commande</h4>
+        <button class="btn btn-sm btn-outline-secondary" id="closeCart">✕</button>
+      </div>
+    </div>
+    <div class="p-4" id="cartItems">
+      <p class="text-muted text-center py-4">Votre panier est vide.</p>
+    </div>
+    <div class="p-4 border-top position-sticky bottom-0 bg-body" style="border-color: var(--border-color) !important;">
+      <div class="d-flex justify-content-between mb-3">
+        <strong>Total</strong>
+        <span id="cartTotal">0 F CFA</span>
+      </div>
+      <a href="#" class="btn btn-loman w-100 d-flex align-items-center justify-content-center gap-2" id="whatsappOrder">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="24" height="24"> Commander via WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <footer class="footer-loman mt-5">
+    <div class="container py-4">
+      <p class="text-center mb-0">© 2026 Chez Loman Restaurant</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "categories": {
+    "sauces": "Sauces",
+    "grillades": "Grillades",
+    "specialites": "Spécialités",
+    "boissons": "Boissons"
+  },
+  "plats": [
+    {
+      "id": 1,
+      "nom": "Garba de Chez Loman",
+      "description": "Sauce d'arachide riche avec viande tendre",
+      "prix": 1000,
+      "categorie": "specialites",
+      "image": "images/garba_de_chez_loman.png"
+    },
+    {
+      "id": 2,
+      "nom": "Sauce Aubergine",
+      "description": "Sauce aux aubergines sauvages, authentique",
+      "prix": 1500,
+      "categorie": "sauces",
+      "image": "images/sauce_aubergine.png"
+    },
+    {
+      "id": 3,
+      "nom": "Sauce Kopê",
+      "description": "Sauce traditionnelle avec viande et légumes",
+      "prix": 1500,
+      "categorie": "sauces",
+      "image": "images/sauce_kopê.png"
+    },
+    {
+      "id": 4,
+      "nom": "Poulet Braisé",
+      "description": "Poulet grillé aux épices, savoureux et tendre",
+      "prix": 2000,
+      "categorie": "grillades",
+      "image": "images/poulet_braisé_poulet_sauté.png"
+    },
+    {
+      "id": 5,
+      "nom": "Gombo Grillé + Riz",
+      "description": "Gombo cuit sur charbon avec riz blanc",
+      "prix": 1500,
+      "categorie": "grillades",
+      "image": "images/gombo_grillé+riz.png"
+    },
+    {
+      "id": 6,
+      "nom": "Poisson Braisé",
+      "description": "Poisson frais grillé à la perfection",
+      "prix": 2500,
+      "categorie": "grillades",
+      "image": "images/poisson_braisé.png"
+    },
+    {
+      "id": 7,
+      "nom": "Foutou Banane ou Riz",
+      "description": "Spécialité ivoirienne traditionnelle",
+      "prix": 1200,
+      "categorie": "specialites",
+      "image": "images/foutou_banane_ou_riz.png"
+    },
+    {
+      "id": 8,
+      "nom": "Eau Fraîche",
+      "description": "Boisson rafraîchissante naturelle",
+      "prix": 300,
+      "categorie": "boissons",
+      "image": "images/logo-loman (2).png"
+    }
+  ]
+}
